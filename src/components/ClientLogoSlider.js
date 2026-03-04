@@ -21,7 +21,7 @@ export default function ClientLogoSlider() {
           </h2>
           <div className="w-20 h-1 bg-primary mx-auto rounded-full mb-6"></div>
           <p className="text-gray-500 max-w-2xl mx-auto">
-            Trusted by industry leaders across Pakistan.
+            Trusted by industry leaders globally.
           </p>
         </motion.div>
       </div>

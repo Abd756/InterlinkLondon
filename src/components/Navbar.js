@@ -18,16 +18,20 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // If we are in the manufacturing section, Home links there. Otherwise default to Automation.
-  const homeLink = router.pathname.startsWith('/manufacturing') ? '/manufacturing' : '/automation';
+  // Home link now always points to the root index (which will be the automation page)
+  const homeLink = '/';
 
   return (
     <nav className={`sticky top-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-[#1a2a47] shadow-xl py-2' : 'bg-white shadow-md py-4'
       }`}>
-      <div className="w-full flex items-center h-16 px-4">
+      <div className={`w-full flex items-center transition-all duration-300 px-4 ${isScrolled ? 'h-16' : 'h-24'}`}>
         <div className="flex items-center flex-shrink-0 ml-2 md:ml-6">
           <Link href="/" className={`flex items-center p-2 rounded-xl transition-colors ${isScrolled ? 'bg-white' : ''}`}>
-            <img src="/images/Logo.png" alt="Interlink Enterprises Logo" className="h-10 md:h-12 w-auto" />
+            <img
+              src="/images/Logo_London.png"
+              alt="Interlink London Logo"
+              className={`transition-all duration-300 ${isScrolled ? 'h-12 md:h-14' : 'h-16 md:h-20'} w-auto`}
+            />
           </Link>
         </div>
         <div className="flex-1 flex items-center justify-end">
@@ -50,7 +54,7 @@ export default function Navbar() {
 
 function MobileMenu({ isScrolled }) {
   const router = useRouter();
-  const homeLink = router.pathname.startsWith('/manufacturing') ? '/manufacturing' : '/automation';
+  const homeLink = '/';
   const [open, setOpen] = useState(false);
   // Helper to close drawer on link click
   const handleLinkClick = () => setOpen(false);

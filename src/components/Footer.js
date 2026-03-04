@@ -6,31 +6,28 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:justify-between md:items-start gap-8">
         {/* Logo & Company */}
         <div className="flex flex-col items-start mb-6 md:mb-0">
-          <img src="/images/Logo.png" alt="Interlink Logo" className="h-10 w-auto mb-2" />
-          <span className="font-bold text-lg tracking-wide">Interlink Enterprises</span>
+          <img src="/images/Logo_London.png" alt="Interlink London Logo" className="h-16 w-auto mb-4" />
+          <span className="font-bold text-lg tracking-wide">Interlink London</span>
           <span className="text-sm mt-1">Empowering Industries with Automation</span>
         </div>
         {/* Address & Contact */}
         <div className="text-sm mb-6 md:mb-0">
-          <span className="font-semibold text-lg border-b-2 border-orange-500 mb-4 inline-block">Head Office</span>
+          <span className="font-semibold text-lg border-b-2 border-orange-500 mb-4 inline-block">Operating Address</span>
           <address className="not-italic mt-2 leading-relaxed text-gray-300">
-            Plot No. 118, 2KM – Mominpura Road,<br />
-            Al-Siraj Park (Daroghawala)<br />
-            Tehsil Cantt, Lahore-54920 Pakistan.
+            61 Babbacombe Gardens<br />
+            Ilford<br />
+            Essex, IG4 5LZ
           </address>
           <div className="mt-4 space-y-1 text-gray-300">
             <p className="flex items-center gap-2">
               <span className="font-bold text-white">Email:</span>
-              <a href="mailto:interlink@interlink.com.pk" className="hover:text-orange-500 transition-colors">interlink@interlink.com.pk</a>
+              <a href="mailto:info@interlinklondon.com" className="hover:text-orange-500 transition-colors">info@interlinklondon.com</a>
             </p>
             <div className="pt-2">
               <span className="font-bold text-white block mb-1">Contact Numbers:</span>
-              <div className="grid grid-cols-2 gap-x-4 gap-y-1">
-                <a href="tel:+924236540940" className="hover:text-orange-500 transition-colors">+92-42-36540940</a>
-                <a href="tel:+924236540941" className="hover:text-orange-500 transition-colors">+92-42-36540941</a>
-                <a href="tel:+924236540942" className="hover:text-orange-500 transition-colors">+92-42-36540942</a>
-                <a href="tel:+924236553241" className="hover:text-orange-500 transition-colors">+92-42-36553241</a>
-                <a href="tel:+924236553242" className="hover:text-orange-500 transition-colors">+92-42-36553242</a>
+              <div className="flex flex-col gap-y-1">
+                <a href="tel:02031503703" className="hover:text-orange-500 transition-colors">02031503703</a>
+                <a href="tel:07793208729" className="hover:text-orange-500 transition-colors">07793208729</a>
               </div>
             </div>
           </div>
@@ -56,7 +53,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-white border-opacity-20 mt-8 pt-4 text-center text-xs text-white/80">
-        © {new Date().getFullYear()} Interlink Enterprises. All rights reserved.
+        © {new Date().getFullYear()} Interlink London. All rights reserved.
       </div>
     </footer>
   );

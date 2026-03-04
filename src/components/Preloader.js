@@ -50,7 +50,7 @@ export default function Preloader() {
               className="mb-12 text-center"
             >
               <h1 className="text-5xl md:text-7xl font-black text-white uppercase tracking-tighter relative overflow-hidden group">
-                <span className="relative z-10">Interlink</span>
+                <span className="relative z-10 text-4xl md:text-6xl">Interlink London</span>
                 <motion.div
                   className="absolute inset-0 bg-blue-500 z-0"
                   initial={{ x: "-100%" }}

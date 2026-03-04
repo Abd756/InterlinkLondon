@@ -34,13 +34,9 @@ export default function MyApp({ Component, pageProps }) {
   return (
     <>
       {(loading || routeLoading) && <Preloader />}
-      {router.pathname === '/' ? (
+      <MainLayout>
         <Component {...pageProps} />
-      ) : (
-        <MainLayout>
-          <Component {...pageProps} />
-        </MainLayout>
-      )}
+      </MainLayout>
     </>
   );
 }

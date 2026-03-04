@@ -4,23 +4,23 @@ import { ExperienceIcon, TeamIcon, TechIcon, SupportIcon } from './WhyChooseUsIc
 const features = [
   {
     icon: <ExperienceIcon />,
-    title: '30+ Years Experience',
-    desc: 'Decades of expertise in industrial automation solutions.'
+    title: 'Global Standards',
+    desc: 'Adhering to international quality and safety standards in every automation project.'
   },
   {
     icon: <TeamIcon />,
-    title: 'Certified Engineers',
-    desc: 'Skilled, certified professionals for every project.'
+    title: 'Expert Execution',
+    desc: 'Precision-driven automation solutions tailored for modern industry.'
   },
   {
     icon: <TechIcon />,
     title: 'Cutting-Edge Technology',
-    desc: 'We use the latest technology for maximum efficiency.'
+    desc: 'We use the latest high-performance technology for maximum efficiency.'
   },
   {
     icon: <SupportIcon />,
-    title: '24/7 Support',
-    desc: 'Reliable support whenever you need it.'
+    title: 'Reliable Support',
+    desc: 'Dedicated technical support to ensure your operations run smoothly.'
   }
 ];
 
@@ -51,7 +51,7 @@ export default function HomeWhyChooseUsSection() {
             Why Choose <span className="text-orange-400">Us</span>
           </h2>
           <p className="text-blue-100 text-lg max-w-2xl mx-auto">
-            Empowering industries with reliability, innovation, and expertise.
+            Empowering industries with reliability, innovation, and precision.
           </p>
         </motion.div>
 

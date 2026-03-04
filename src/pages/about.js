@@ -43,7 +43,7 @@ export default function About() {
             transition={{ duration: 0.8 }}
             className="text-5xl md:text-7xl font-extrabold tracking-tight mb-6"
           >
-            Engineering <span className="text-orange-500">Excellence</span> Since 1996
+            Engineering <span className="text-orange-500">Excellence</span> Globally
           </motion.h1>
           <motion.p
             initial={{ opacity: 0 }}
@@ -51,7 +51,7 @@ export default function About() {
             transition={{ delay: 0.4, duration: 0.8 }}
             className="text-xl text-gray-300 max-w-3xl mx-auto"
           >
-            Pioneering Automation & Manufacturing solutions across Pakistan and beyond.
+            Pioneering Automation & Industrial solutions for global markets.
           </motion.p>
         </div>
       </section>
@@ -74,20 +74,20 @@ export default function About() {
             <div className="w-20 h-1 bg-orange-500 rounded-full"></div>
 
             <p className="text-lg text-gray-600 leading-relaxed">
-              <strong>Interlink Group of Companies</strong> is a premier industrial solutions provider, comprised of two dynamic divisions: <strong>Interlink Enterprises</strong> (Automation) and our Manufacturing Division. Since our inception in 1996, we have been dedicated to transforming the process industry through professionally implemented solutions.
+              <strong>Interlink London</strong> is a premier industrial solutions provider, dedicated to transforming the process industry through professionally implemented solutions.
             </p>
             <p className="text-lg text-gray-600 leading-relaxed">
-              We bridge the gap between world-class technology manufacturers and local industries, ensuring that our clients have access to 100% original, high-performance products backed by our renowned after-sales support.
+              We bridge the gap between world-class technology manufacturers and industries, ensuring that our clients have access to 100% original, high-performance products backed by our renowned after-sales support.
             </p>
 
             <div className="pt-4 grid grid-cols-2 gap-8">
               <div className="border-l-4 border-primary pl-4">
-                <span className="block text-3xl font-bold text-gray-900">25+</span>
-                <span className="text-gray-500">Years of Experience</span>
+                <span className="block text-3xl font-bold text-gray-900">UK</span>
+                <span className="text-gray-500">Based Entity</span>
               </div>
               <div className="border-l-4 border-orange-500 pl-4">
                 <span className="block text-3xl font-bold text-gray-900">500+</span>
-                <span className="text-gray-500">Projects Completed</span>
+                <span className="text-gray-500">Global Projects</span>
               </div>
             </div>
           </motion.div>
@@ -101,7 +101,7 @@ export default function About() {
           >
             {/* IMAGE PLACEHOLDER: Company Building, Team, or High-Tech Machinery */}
             {/* IMAGE PLACEHOLDER: Company Building, Team, or High-Tech Machinery */}
-            <img src="/images/officeImage.webp" alt="Interlink Corporate Office" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <img src="/images/about_industrial.png" alt="Industrial Automation Excellence" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
             {/* Decorative colored overlay on hover */}
             <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
           </motion.div>
@@ -178,51 +178,7 @@ export default function About() {
       {/* ----------------------------------------------------------------------------------
          4. CEO MESSAGE
          ---------------------------------------------------------------------------------- */}
-      <section className="py-24 max-w-[96rem] mx-auto px-6 md:px-0">
-        <div className="bg-gradient-to-br from-blue-50 to-white rounded-3xl p-8 md:p-12 shadow-xl border border-blue-100 flex flex-col md:flex-row items-start gap-12 relative overflow-hidden">
 
-          {/* Decorative Quote Icon */}
-          <div className="absolute top-0 right-0 text-gray-100 text-9xl font-serif leading-none opacity-50 pointer-events-none">"</div>
-
-          {/* CEO Image Side */}
-          <motion.div
-            className="w-full md:w-1/3 flex flex-col items-center text-center"
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
-            <div className="w-full max-w-[300px] rounded-3xl overflow-hidden border-8 border-white shadow-2xl mb-6 relative z-10">
-              <img src="/images/ceo.jpg" alt="Muhammad Irfan - CEO" className="w-full h-auto" />
-            </div>
-            <h3 className="text-2xl font-bold text-gray-900">Muhammad Irfan</h3>
-            <p className="text-primary font-medium">CEO, Interlink Enterprises</p>
-          </motion.div>
-
-          {/* CEO Text Side */}
-          <motion.div
-            className="w-full md:w-2/3 relative z-10"
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-          >
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8">Message from the CEO</h2>
-
-            <div className="space-y-6 text-gray-700 leading-relaxed text-lg">
-              <p>
-                "Interlink Enterprises is committed to delivering innovative industrial automation and control solutions across a variety of manufacturing sectors. Acknowledged by suppliers and clients over the past decade, our solutions provide relief for automation services and control in a manner that is mutually beneficial and rewarding for the Interlink and our customers.
-              </p>
-              <p>
-                Over the two decades, the Interlink family has expanded to include categories of clients belonging to the Food, Beverage, Chemical, Pharmaceutical, Oil & Gas Sector, Cement, Fertilizer, Chemical, Paper, Power Plant Steel, Sugar, Textile, Packaging and Automobile industries. Interlink now possesses an immense wealth of knowledge, skillset, and expertise at delivering quality and value-added automation solutions. Using a comprehensive approach, we have adopted the ‘customer-first’ notion in understanding the customer’s need and implementing the automation services and control accordingly. This has enabled us to become fully equipped in carrying out everything from minor modifications to turnkey automation projects in a technically sound manner.
-              </p>
-              <p>
-                Coupled with our innovative solutions, expertise, dedication, and unparalleled cooperation of team and industry, I am certain that Interlink Enterprise will bring about strong, powerful, and optimized results for the entire Interlink family for the year ahead. We, at Interlink Enterprises, will exert ourselves to respect the clients’ future and live up to their expectations."
-              </p>
-            </div>
-          </motion.div>
-        </div>
-      </section>
 
       {/* ----------------------------------------------------------------------------------
          5. OUR JOURNEY (Timeline)
@@ -253,7 +209,7 @@ export default function About() {
 
             <div className="space-y-12 md:space-y-24">
 
-              {/* 1996 - Left Side */}
+              {/* Inception - Left Side */}
               <motion.div
                 className="relative flex flex-col md:flex-row items-center justify-between"
                 initial={{ opacity: 0, y: 50 }}
@@ -262,10 +218,10 @@ export default function About() {
                 transition={{ duration: 0.6 }}
               >
                 <div className="order-1 md:w-5/12 text-left pl-20 md:pl-0 md:text-right md:pr-10">
-                  <span className="text-orange-500 font-bold text-xl block mb-2 tracking-widest">1996</span>
-                  <h4 className="text-3xl font-bold mb-4 text-white">Inception</h4>
+                  <span className="text-orange-500 font-bold text-xl block mb-2 tracking-widest">Global Reach</span>
+                  <h4 className="text-3xl font-bold mb-4 text-white">Our Foundation</h4>
                   <p className="text-gray-400 leading-relaxed bg-gray-800/50 p-6 rounded-2xl backdrop-blur-sm border border-gray-700 hover:border-orange-500/50 transition-colors">
-                    Interlink Enterprises was founded, setting the foundation for automation excellence in Pakistan. A small team with a massive vision to revolutionize industrial efficiency.
+                    Interlink London was founded with a massive vision to revolutionize industrial efficiency through advanced automation. Our foundation is built on excellence and global standards.
                   </p>
                 </div>
 
@@ -275,7 +231,7 @@ export default function About() {
                 <div className="order-2 md:w-5/12"></div>
               </motion.div>
 
-              {/* 2010 - Right Side */}
+              {/* Expansion - Right Side */}
               <motion.div
                 className="relative flex flex-col md:flex-row items-center justify-between"
                 initial={{ opacity: 0, y: 50 }}
@@ -289,10 +245,10 @@ export default function About() {
                 <div className="absolute left-8 md:left-1/2 -ml-3 w-6 h-6 bg-gray-900 border-4 border-primary rounded-full z-10 shadow-[0_0_15px_rgba(40,86,163,0.6)]"></div>
 
                 <div className="order-2 md:w-5/12 text-left pl-20 md:pl-10">
-                  <span className="text-primary font-bold text-xl block mb-2 tracking-widest">2010</span>
-                  <h4 className="text-3xl font-bold mb-4 text-white">Manufacturing Division</h4>
+                  <span className="text-primary font-bold text-xl block mb-2 tracking-widest">Innovation</span>
+                  <h4 className="text-3xl font-bold mb-4 text-white">Advanced Solutions</h4>
                   <p className="text-gray-400 leading-relaxed bg-gray-800/50 p-6 rounded-2xl backdrop-blur-sm border border-gray-700 hover:border-primary/50 transition-colors">
-                    Expanded operations to include a dedicated Manufacturing Division. We began local production of high-quality cable trays and industrial parts to meet growing demand.
+                    We've expanded our capabilities to provide specialized industrial automation parts and control systems, ensuring high-quality standards for our global clientele.
                   </p>
                 </div>
               </motion.div>
@@ -306,10 +262,10 @@ export default function About() {
                 transition={{ duration: 0.6, delay: 0.4 }}
               >
                 <div className="order-1 md:w-5/12 text-left pl-20 md:pl-0 md:text-right md:pr-10">
-                  <span className="text-white font-bold text-xl block mb-2 tracking-widest">TODAY</span>
-                  <h4 className="text-3xl font-bold mb-4 text-white">Industry Leaders</h4>
+                  <span className="text-white font-bold text-xl block mb-2 tracking-widest">PRESENT</span>
+                  <h4 className="text-3xl font-bold mb-4 text-white">London Presence</h4>
                   <p className="text-gray-400 leading-relaxed bg-gray-800/50 p-6 rounded-2xl backdrop-blur-sm border border-gray-700 hover:border-white/50 transition-colors">
-                    Serving hundreds of clients globally with a robust portfolio of certifications and partnerships. Interlink is now a synonymous name for trust and quality in the region.
+                    Now serving the UK and global markets from our London base. Interlink London is a synonymous name for trust, quality, and pioneering automation solutions.
                   </p>
                 </div>
 

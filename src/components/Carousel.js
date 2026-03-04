@@ -5,14 +5,14 @@ const slides = [
     image: '/images/corousel/corousel-1.png',
     title: 'Empowering Industries with ',
     highlight: 'Automation',
-    subtitle: 'At Interlink Enterprises, we specialize in delivering cutting-edge automation solutions, transforming industries across Pakistan with our high-quality products and services.',
-    badge: 'INTERLINK GROUP OF COMPANIES',
+    subtitle: 'At Interlink London, we specialize in delivering cutting-edge automation solutions, transforming industries with our high-quality products and services.',
+    badge: 'INTERLINK LONDON',
   },
   {
     image: '/images/corousel/corousel-2.png',
-    title: 'Over Three Decades of ',
+    title: 'Innovation & ',
     highlight: 'Excellence',
-    subtitle: 'Established Since 1996\nInterlink Enterprises has been at the forefront of automation in Pakistan, offering state-of-the-art solutions to diverse industries, from oil & gas to FMCG and power plants.',
+    subtitle: 'Interlink London is at the forefront of automation, offering state-of-the-art solutions to diverse industries, from oil & gas to FMCG and power plants.',
     badge: '',
   },
   {
@@ -24,9 +24,9 @@ const slides = [
   },
   {
     image: '/images/corousel/corousel-4.png',
-    title: 'Over ',
-    highlight: 'Two Decades',
-    subtitle: 'A Legacy of Innovation\nInterlink Enterprises is proud to be a pioneer in industrial automation, offering a wide range of solutions for the oil & gas, cement, power, chemical, and textile industries in Pakistan.',
+    title: 'Pioneering ',
+    highlight: 'Solutions',
+    subtitle: 'A Legacy of Innovation\nInterlink London is proud to provide a wide range of solutions for the oil & gas, cement, power, chemical, and textile industries globally.',
     badge: '',
   },
 ];

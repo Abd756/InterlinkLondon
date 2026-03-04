@@ -80,7 +80,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="text-lg font-bold text-gray-900 mb-1">Our Location</h3>
-                    <p className="text-gray-600 leading-relaxed italic">Al-Siraj park, Building no 118, 1st floor, Mominpura Rd, Daroghawala, Lahore, Pakistan</p>
+                    <p className="text-gray-600 leading-relaxed italic">61 Babbacombe Gardens, Ilford, Essex, IG4 5LZ</p>
                   </div>
                 </div>
 
@@ -92,7 +92,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <h3 className="text-sm font-bold text-gray-400 uppercase tracking-wider">Phone</h3>
-                      <p className="text-gray-900 font-semibold">+92 321 4828131</p>
+                      <p className="text-gray-900 font-semibold">02031503703 / 07793208729</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-4">
@@ -101,7 +101,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <h3 className="text-sm font-bold text-gray-400 uppercase tracking-wider">Email</h3>
-                      <p className="text-gray-900 font-semibold">info@interlink.com</p>
+                      <p className="text-gray-900 font-semibold">info@interlinklondon.com</p>
                     </div>
                   </div>
                 </div>
@@ -109,7 +109,7 @@ export default function Contact() {
                 {/* Map */}
                 <div className="mt-8 h-80 rounded-3xl overflow-hidden shadow-inner border border-gray-100">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3399.2736173268846!2d74.4013143!3d31.5838426!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919106093375b63%3A0xe13d78c3c13b63b2!2sMominpura%20Rd%2C%20Lahore%2C%20Pakistan!5e0!3m2!1sen!2s!4v1703340000000!5m2!1sen!2s"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2480.2523!2d0.0664!3d51.5849!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47d8a657!2s61%20Babbacombe%20Gardens%2C%20Ilford%2C%20UK!5e0!3m2!1sen!2s!4v1703340000000!5m2!1sen!2s"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
